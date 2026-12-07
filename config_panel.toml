@@ -1,0 +1,19 @@
+#:schema https://github.com/YunoHost/apps/raw/main/schemas/config_panel.v1.schema.json
+
+version = "1.0"
+
+[main]
+name.en = "Solocial"
+name.fr = "Solocial"
+services = ["__APP__"]
+
+    [main.access]
+    name.en = "Accounts"
+    name.fr = "Comptes"
+
+        [main.access.allow_registration]
+        ask.en = "Allow anyone to create an account"
+        ask.fr = "Autoriser n'importe qui à créer un compte"
+        help.en = "Existing accounts keep working. Close registrations once everyone you want has signed up."
+        help.fr = "Les comptes existants continuent de fonctionner. Ferme les inscriptions une fois que toutes les personnes voulues se sont inscrites."
+        type = "boolean"

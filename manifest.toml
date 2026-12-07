@@ -1,0 +1,70 @@
+#:schema https://raw.githubusercontent.com/YunoHost/apps/main/schemas/manifest.v2.schema.json
+
+packaging_format = 2
+
+id = "solocial"
+name = "Solocial"
+description.en = "A personal social network where your RSS feeds come alive through AI personas"
+description.fr = "Un réseau social personnel où tes flux RSS prennent vie grâce à des personas IA"
+
+version = "0.2.0~ynh1"
+
+maintainers = ["znvcx"]
+
+[upstream]
+license = "MIT"
+code = "https://github.com/znvcx/solocial"
+
+[integration]
+yunohost = ">= 12.1.17"
+helpers_version = "2.1"
+architectures = "all"
+multi_instance = true
+ldap = false
+sso = false
+disk = "150M"
+ram.build = "300M"
+ram.runtime = "150M"
+
+[install]
+    [install.domain]
+    type = "domain"
+
+    [install.path]
+    type = "path"
+    default = "/solocial"
+
+    [install.init_main_permission]
+    type = "group"
+    default = "visitors"
+
+    [install.allow_registration]
+    ask.en = "Allow anyone to create an account?"
+    ask.fr = "Autoriser n'importe qui à créer un compte ?"
+    help.en = "Each account gets its own isolated bubble and uses its own AI API keys. You can close registrations later from the app's configuration panel, once your own account exists."
+    help.fr = "Chaque compte a sa propre bulle, isolée des autres, et utilise ses propres clés API. Tu pourras fermer les inscriptions plus tard depuis le panneau de configuration de l'application, une fois ton compte créé."
+    type = "boolean"
+    default = true
+
+[resources]
+    [resources.sources.main]
+    url = "https://github.com/znvcx/solocial/archive/refs/tags/v0.2.0.tar.gz"
+    sha256 = "4f86ac35b042783a1d5a47ffd5fafb54a796bc3cb4b83fb652c845829c1239a5"
+    autoupdate.strategy = "latest_github_release"
+
+    [resources.system_user]
+
+    [resources.install_dir]
+
+    [resources.data_dir]
+
+    [resources.permissions]
+    main.url = "/"
+
+    [resources.ports]
+
+    [resources.nodejs]
+    version = "22"
+
+    [resources.apt]
+    packages = "sqlite3"

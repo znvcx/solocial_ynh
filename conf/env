@@ -1,0 +1,9 @@
+# Généré par le paquet YunoHost : les modifications manuelles seront écrasées
+# lors des mises à jour. Utilise le panneau de configuration de l'application.
+HOST=127.0.0.1
+PORT=__PORT__
+BASE_PATH=__PATH__
+DATA_DIR=__DATA_DIR__
+APP_SECRET=__APP_SECRET__
+SECURE_COOKIES=true
+ALLOW_REGISTRATION=__ALLOW_REGISTRATION__

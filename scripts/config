@@ -1,0 +1,23 @@
+#!/bin/bash
+
+#=================================================
+# IMPORT GENERIC HELPERS
+#=================================================
+
+source _common.sh
+source /usr/share/yunohost/helpers
+
+ynh_abort_if_errors
+
+#=================================================
+# SPECIFIC SETTERS
+#=================================================
+
+# Les réglages du panneau sont enregistrés comme réglages de l'application ;
+# on régénère ensuite le .env pour que le service (redémarré par le panneau) les applique.
+ynh_app_config_apply() {
+    _ynh_app_config_apply
+    _solocial_write_env
+}
+
+ynh_app_config_run "$1"
