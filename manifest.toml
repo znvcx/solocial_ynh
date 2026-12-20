@@ -7,7 +7,7 @@ name = "Solocial"
 description.en = "A personal social network where your RSS feeds come alive through AI personas"
 description.fr = "Un réseau social personnel où tes flux RSS prennent vie grâce à des personas IA"
 
-version = "0.5.11~ynh1"
+version = "0.5.12~ynh1"
 
 maintainers = ["znvcx"]
 
@@ -48,8 +48,8 @@ ram.runtime = "150M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/znvcx/solocial/archive/refs/tags/v0.5.11.tar.gz"
-    sha256 = "3c45fde1d27f3495d28a0e6eac8e6708e12ca8cc4a258e7ed8571cc5ef15179d"
+    url = "https://github.com/znvcx/solocial/archive/refs/tags/v0.5.12.tar.gz"
+    sha256 = "70d6842bca9195b822adb92c54634c07a0b1226d7b5f7e0d09151bf0e2a24f95"
     autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
